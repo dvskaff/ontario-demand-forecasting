@@ -34,9 +34,9 @@ gate, serving and monitoring, all automated with GitHub Actions:
 Rewritten automatically after every run.
 
 <!-- RESULTS:START -->
-_IESO demand through 2026-12-04 · champion model v3 (data through 2026-11-15) · last run 2026-12-05 16:24 UTC_
+_IESO demand through 2026-12-04 · champion model v3 (data through 2026-11-15) · last run 2026-12-06 16:24 UTC_
 
-**Next-day forecast (2026-12-05):** peak 17,769 MW at hour ending 18:00 EST (80% interval 17,195–18,405 MW)
+**Next-day forecast (2026-12-05):** peak 17,768 MW at hour ending 18:00 EST (80% interval 17,195–18,430 MW)
 
 | Accuracy | MAPE | Daily peak error | 80% interval coverage* |
 |---|---|---|---|
