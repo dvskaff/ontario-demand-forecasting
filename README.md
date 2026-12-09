@@ -34,16 +34,16 @@ gate, serving and monitoring, all automated with GitHub Actions:
 Rewritten automatically after every run.
 
 <!-- RESULTS:START -->
-_IESO demand through 2026-12-07 · champion model v6 (data through 2026-12-06) · last run 2026-12-08 19:33 UTC_
+_IESO demand through 2026-12-08 · champion model v6 (data through 2026-12-06) · last run 2026-12-09 22:27 UTC_
 
-**Next-day forecast (2026-12-08):** peak 19,226 MW at hour ending 18:00 EST (80% interval 18,759–19,700 MW)
+**Next-day forecast (2026-12-09):** peak 18,852 MW at hour ending 18:00 EST (80% interval 18,369–19,703 MW)
 
 | Accuracy | MAPE | Daily peak error | 80% interval coverage* |
 |---|---|---|---|
 | Backtest, LightGBM quantile (12 monthly folds) | 2.91% | 2.73% | 61% |
 | Baseline: same hour last week | 6.59% | 6.07% | – |
 | Baseline: same hour yesterday | 4.73% | 3.98% | – |
-| **Live**, issued forecasts, last 28 days | 2.54% | 2.45% | 76% |
+| **Live**, issued forecasts, last 28 days | 2.50% | 2.38% | 77% |
 
 _*Backtest coverage is before the conformal calibration of the interval; the live row is after._
 
