@@ -34,20 +34,20 @@ gate, serving and monitoring, all automated with GitHub Actions:
 Rewritten automatically after every run.
 
 <!-- RESULTS:START -->
-_IESO demand through 2026-12-31 · champion model v9 (data through 2026-12-27) · last run 2027-01-01 15:50 UTC_
+_IESO demand through 2027-01-01 · champion model v9 (data through 2026-12-27) · last run 2027-01-02 14:30 UTC_
 
-**Next-day forecast (2027-01-01):** peak 17,131 MW at hour ending 18:00 EST (80% interval 16,600–18,166 MW)
+**Next-day forecast (2027-01-02):** peak 18,034 MW at hour ending 18:00 EST (80% interval 17,379–18,623 MW)
 
 | Accuracy | MAPE | Daily peak error | 80% interval coverage* |
 |---|---|---|---|
 | Backtest, LightGBM quantile (12 monthly folds) | 2.91% | 2.78% | 62% |
 | Baseline: same hour last week | 6.59% | 6.07% | – |
 | Baseline: same hour yesterday | 4.73% | 3.98% | – |
-| **Live**, issued forecasts, last 28 days | 2.80% | 2.18% | 73% |
+| **Live**, issued forecasts, last 28 days | 2.88% | 2.25% | 73% |
 
 _*Backtest coverage is before the conformal calibration of the interval; the live row is after._
 
-**Registry:** 9 model version(s) in MLflow · **Inputs vs. same weeks last year (Evidently):** 6 of 6 columns shifted (this period was +7.1 °C vs. last year, with demand -7.4%)
+**Registry:** 9 model version(s) in MLflow · **Inputs vs. same weeks last year (Evidently):** 6 of 6 columns shifted (this period was +7.1 °C vs. last year, with demand -7.3%)
 
 **API image:** `docker run -p 8000:8000 ghcr.io/dvskaff/ontario-demand-api:latest`
 <!-- RESULTS:END -->
